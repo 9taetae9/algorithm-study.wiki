@@ -10,3 +10,4 @@
 | 2025.01.22 | [프로그래머스 250136 - 석유 시추](https://school.programmers.co.kr/learn/courses/30/lessons/250136?language=java) | 그래프 탐색 |
 | 2025.01.23 | [프로그래머스 340211 - 충돌위험 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/340211?language=java) | 그래프 탐색 |
 | 2025.01.24 | [LeetCode 230 - Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/?envType=study-plan-v2&envId=top-interview-150) | 이진 탐색 트리 |
+| 2025.01.25 | [백준 2343 - 기타 레슨](https://www.acmicpc.net/problem/2343) | 이분 탐색 |
