@@ -10,3 +10,4 @@
 | 2025.01.29 | [Programmers 178871 - 달리기 경주](https://school.programmers.co.kr/learn/courses/30/lessons/178871) | 구현, 해시맵 |
 | 2025.01.30 | [Programmers 131127 - 할인 행사](https://school.programmers.co.kr/learn/courses/30/lessons/131127) | 해시맵, 슬라이딩 윈도우 |
 | 2025.01.31 | [Baekjoon 2667 - 단지번호붙이기](https://www.acmicpc.net/problem/2667) | BFS, DFS, 그래프 탐색 |
+| 2025.02.01 | [LeetCode 11 - Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 투포인터, 그리디 |
