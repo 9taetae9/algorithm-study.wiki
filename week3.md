@@ -4,4 +4,4 @@
 
 | 날짜 | 문제 | 분류 |
 |:---:|:---:|:---:|
-| 2025.02.02 | [LeetCode 191 - Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/description/?envType=study-plan-v2&envId=top-interview-150) | Bit Manipulation |
+| 2025.02.02 | [Programmers 258707 - n + 1 카드게임](https://school.programmers.co.kr/learn/courses/30/lessons/258707) |  |
