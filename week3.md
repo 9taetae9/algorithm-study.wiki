@@ -6,4 +6,4 @@
 |:---:|:---:|:---:|
 | 2025.02.02 | [Programmers 258707 - n + 1 카드게임](https://school.programmers.co.kr/learn/courses/30/lessons/258707) | DP, 백트래킹 |
 | 2025.02.03 | [Programmers 12903 - 가운데 글자 가져오기](https://github.com/9taetae9/algorithm-study/issues/73) | 문자열 처리 |
-| 2025.02.04 | [Baekjoon 1920 - 수 찾](https://www.acmicpc.net/problem/1920) | 이분 탐색 |
+| 2025.02.04 | [Baekjoon 1920 - 수 찾기](https://www.acmicpc.net/problem/1920) | 이분 탐색 |
