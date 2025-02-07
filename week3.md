@@ -8,4 +8,5 @@
 | 2025.02.03 | [Programmers 12903 - 가운데 글자 가져오기](https://github.com/9taetae9/algorithm-study/issues/73) | 문자열 처리 |
 | 2025.02.04 | [Baekjoon 1920 - 수 찾기](https://www.acmicpc.net/problem/1920) | 이분 탐색 |
 | 2025.02.05 | [Programmers 135808 - 과일 장수](https://school.programmers.co.kr/learn/courses/30/lessons/135808?language=java) | 그리디 |
+| 2025.02.06 | [Programmers 154538 - 숫자 변환하기](https://school.programmers.co.kr/learn/courses/30/lessons/154538) | BFS, DP |
 | 2025.02.07 | [Programmers 250137 - 붕대 감기](https://school.programmers.co.kr/learn/courses/30/lessons/250137) | 오늘 풀고나서 수정|
