@@ -10,4 +10,4 @@
 | 2025.02.05 | [Programmers 135808 - 과일 장수](https://school.programmers.co.kr/learn/courses/30/lessons/135808?language=java) | 그리디 |
 | 2025.02.06 | [Programmers 154538 - 숫자 변환하기](https://school.programmers.co.kr/learn/courses/30/lessons/154538) | BFS, DP |
 | 2025.02.07 | [Programmers 250137 - 붕대 감기](https://school.programmers.co.kr/learn/courses/30/lessons/250137) | 구현 |
-| 2025.02.08 | [Programmers 340212 - 퍼즐 게임 챌린지](https://school.programmers.co.kr/learn/courses/30/lessons/340212) | 제출 후 수정 |
+| 2025.02.08 | [Programmers 340212 - 퍼즐 게임 챌린지](https://school.programmers.co.kr/learn/courses/30/lessons/340212) | 이분 탐색 |
