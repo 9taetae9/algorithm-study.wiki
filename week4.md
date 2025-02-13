@@ -10,3 +10,4 @@
 | 2025.02.12 | [Programmers 131704 - 택배 상자](https://school.programmers.co.kr/learn/courses/30/lessons/131704) | 구현 |
 | 2025.02.13 | [Programmers 118667 - 두 큐 합 같게 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/118667) | 구현 |
 | 2025.02.14 | [LeetCode 101 - Symmetric Tree](https://leetcode.com/problems/symmetric-tree/description/) | 트리 |
+| 2025.02.15 | [Programmers 181188 - 요격 시스템 ](https://school.programmers.co.kr/learn/courses/30/lessons/181188#) | 그리디 알고리즘 |
