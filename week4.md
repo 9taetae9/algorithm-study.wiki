@@ -9,3 +9,4 @@
 | 2025.02.11 | [Programmers 64061 - 크레인 인형뽑기 게임](https://school.programmers.co.kr/learn/courses/30/lessons/64061) | 스택 |
 | 2025.02.12 | [Programmers 131704 - 택배 상자](https://school.programmers.co.kr/learn/courses/30/lessons/131704) | 구현 |
 | 2025.02.13 | [Programmers 118667 - 두 큐 합 같게 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/118667) | 구현 |
+| 2025.02.14 | [LeetCode 101 - Symmetric Tree](https://leetcode.com/problems/symmetric-tree/description/) | 트리 |
