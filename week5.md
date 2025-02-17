@@ -5,3 +5,4 @@
 | 날짜 | 문제 | 분류 |
 |:---:|:---:|:---:|
 | 2025.02.17 | [Baekjoon 1260 - DFS 와 BFS](https://www.acmicpc.net/problem/1260)| DFS, BFS|
+| 2025.02.18 | [Programmers 42885 - 구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885)| Greedy |
