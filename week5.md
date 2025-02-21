@@ -9,3 +9,4 @@
 | 2025.02.19 | [Baekjoon 1051 - 숫자 정사각형](https://www.acmicpc.net/problem/1051) | Brute Force|
 | 2025.02.20 | [LeetCode 112 - Path Sum](https://leetcode.com/problems/path-sum/description/) | BinaryTree |
 | 2025.02.21 | [LeetCode 222 - Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/description/) | BinaryTree |
+| 2025.02.22 | [Programmers 340198 - 공원](https://school.programmers.co.kr/learn/courses/30/lessons/340198) | 완전 탐색, DP |
