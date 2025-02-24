@@ -4,4 +4,4 @@
 
 | 날짜 | 문제 | 분류 |
 |:---:|:---:|:---:|
-| 2025.02.24 | | [Baekjoon 11047 - 동전 0](https://www.acmicpc.net/problem/11047)| Greedy |
+| 2025.02.24 | [Baekjoon 11047 - 동전 0](https://www.acmicpc.net/problem/11047)| Greedy |
