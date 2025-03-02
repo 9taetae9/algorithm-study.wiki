@@ -68,11 +68,5 @@ PR 생성 시, 아래 라벨을 적절히 활용해주세요.
 - 팀원과의 자유로운 코드 리뷰 및 토의를 통해 스터디 목표를 달성합니다.
 
 ---
-## 🖌️&nbsp;&nbsp;출제 담당 요일
-|Sun|Mon|Tue|Wed|Thu|Fri|Sat|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|[@gildong](https://github.com/gildong)|[@gildong](https://github.com/gildong)|[@gildong](https://github.com/gildong)|[@gildong](https://github.com/gildong)|[@gildong](https://github.com/gildong)|[@gildong](https://github.com/gildong)|[@gildong](https://github.com/gildong)|
-
----
 
 함께 즐겁고 의미 있는 스터디를 만들어 나가길 기대합니다! 😊
