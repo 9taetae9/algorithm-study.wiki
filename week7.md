@@ -4,6 +4,6 @@
 
 | 날짜 | 문제 | 분류 |
 |:---:|:---:|:---:|
-| 2025.03.03 | [Programmers 131701 - 연속 부분 수열 합의 개수](https://school.programmers.co.kr/learn/courses/30/lessons/131701)|  |
+| 2025.03.03 | [Programmers 131701 - 연속 부분 수열 합의 개수](https://school.programmers.co.kr/learn/courses/30/lessons/131701)| Brute Force |
 | 2025.03.04 | [Programmers 12899 - 124 나라의 숫자](https://school.programmers.co.kr/learn/courses/30/lessons/12899)| 진법 변환 응용 |
 | 2025.03.05 | [Baekjoon 1018 - 체스판 다시 칠하기](https://www.acmicpc.net/problem/1018) | Brute Force |
