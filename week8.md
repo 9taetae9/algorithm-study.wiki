@@ -5,3 +5,4 @@
 | 날짜 | 문제 | 분류 |
 |:---:|:---:|:---:|
 | 2025.03.10 | [Baekjoon 9372 - 상근이의 여행](https://www.acmicpc.net/problem/9372) | Graph | 
+| 2025.03.11 | [Programmers 160586 - 대충 만든 자판](https://school.programmers.co.kr/learn/courses/30/lessons/160586) | 문자열 처리 | 
