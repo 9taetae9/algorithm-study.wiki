@@ -5,3 +5,4 @@
 |     날짜     |                                                 문제                                                 |    분류     |
 |:----------:|:--------------------------------------------------------------------------------------------------:|:---------:|
 | 2025.04.28 | [Programmers 42888 - 오픈채팅방](https://school.programmers.co.kr/learn/courses/30/lessons/42888) |    | 
+| 2025.04.30 | [Programmers 92334 - 신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334) |    | 
